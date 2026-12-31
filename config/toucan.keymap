@@ -393,6 +393,15 @@
             mods = <(MOD_LCTL)>;
         };
 
+        morph_Swapper: morph_Swapper {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORPH_SWAPPER";
+            bindings = <&swapper>, <&swapper>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT)>;
+        };
+
         ht_ccedille: ht_ccedille {
             compatible = "zmk,behavior-hold-tap";
             label = "HT_CCEDILLE";
@@ -1097,7 +1106,7 @@
         TRCK {
             display-name = "TPAD";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &swapper  &mkp MB1  &mkp MB2  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LEFT_ALT  &kp LSHIFT  &kp LCTRL  &kp RCTRL  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &morph_Swapper  &mkp MB1  &mkp MB2  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LEFT_ALT  &kp LSHIFT  &kp LCTRL  &kp RCTRL  &trans  &trans
             >;
         };
 
